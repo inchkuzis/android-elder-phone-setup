@@ -1,0 +1,12 @@
+# build output and secrets
+guard/out/
+*.apk
+*.idsig
+*.keystore
+*.jks
+# phone data: backups, logs, screenshots
+backup*/
+phase0/
+changes.log
+undo.sh
+*.png
