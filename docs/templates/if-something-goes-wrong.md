@@ -27,7 +27,7 @@ Display size changed. Computer: `adb shell wm density <value that worked>`. Phon
 Admin connects with AnyDesk to address ______________ using the unattended-access password. If it fails, open AnyDesk on the phone once and try again.
 
 ## An app was removed by mistake / undo things
-With the phone on the admin's computer over USB:
+First turn USB debugging back on (Settings → Developer options), then connect the phone to the admin's computer over USB:
 - One app: `adb shell cmd package install-existing <package>` or `adb shell pm enable <package>`.
 - Everything: `bash undo.sh` (dry run), then `bash undo.sh --run`.
 

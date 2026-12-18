@@ -16,6 +16,6 @@ These are the open doors without a device-owner lock. **G** = the user could do 
 | Remove the ad-blocking DNS | Settings → Connections → More connection settings → Private DNS | Ads come back | K |
 | Stop Guard | Guard PIN; or turn off device admin, then uninstall | Volume/Wi-Fi rules stop until the next restart | K |
 | Factory reset | Settings → General management → Reset, or recovery mode | Everything erased; Google password needed | K |
-| Anything | USB debugging is on: a computer with adb can change everything | — | K with a PC |
+| Anything | Turn Developer options + USB debugging on (switch it off after setup), then a computer with adb can change everything | — | K with a PC |
 
 If any of these becomes a real problem, set up the device-owner method on a freshly reset phone (see `lessons-android-11.md`).

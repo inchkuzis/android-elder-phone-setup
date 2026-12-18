@@ -31,6 +31,9 @@ It was built and tested on a **Galaxy A10 (SM-A105F), Android 11, One UI 3.1** t
 
    You approve each risky step.
 5. Read [docs/lessons-android-11.md](docs/lessons-android-11.md) first. It lists what does and doesn't work on Android 11 and saves hours.
+6. When everything passes, **turn USB debugging off** (Settings → Developer options). Guard and the settings keep working without it. To undo or fix things later, turn it back on, plug in and accept the prompt.
+
+On the test phone, every step of the 10-step test passed, including restarts.
 
 You can also do it by hand with the tools below.
 
